@@ -1,0 +1,102 @@
+:root {
+  --white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-900: hsl(218, 44%, 22%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: var(--slate-300);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-inline: clamp(1.6rem, 4vw, 2.4rem);
+  padding-block: clamp(1.6rem, 4vw, 2.4rem);
+}
+
+.container {
+  background-color: var(--white);
+  max-width: 32rem;
+  border-radius: 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.4rem;
+  padding: 1.6rem 1.6rem 4rem;
+  text-align: center;
+}
+
+.card-image {
+  width: 100%;
+  max-width: 28.8rem;
+  aspect-ratio: 1 / 1;
+  border-radius: 1rem;
+  display: block;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  padding: 0 1.6rem;
+  gap: 1.6rem;
+}
+
+.title {
+  font-size: 2.2rem;
+  color: var(--slate-900);
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  color: var(--slate-500);
+}
+
+.attribution {
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--slate-900);
+  padding: 0.8rem 1.6rem;
+}
+
+.attribution a {
+  color: var(--slate-900);
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    outline 0.3s ease;
+}
+
+.attribution a:hover {
+  color: var(--white);
+  background-color: var(--slate-900);
+}
+
+.attribution a:focus-visible {
+  outline: 2px solid var(--slate-900);
+  border-radius: 0.2rem;
+}
